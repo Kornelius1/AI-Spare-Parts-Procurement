@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-BOR-2026-0033",
+  "supplier_name": "PT BORNEO HEAVY EQUIPMENT",
+  "items": [
+    {
+      "description": "Hydraulic Valve",
+      "part_number": "JAV-500-002",
+      "quantity": 1,
+      "unit_price": 179000000.0,
+      "currency": "IDR",
+      "lead_time_days": 5,
+      "warranty_months": null,
+      "condition": "Original"
+    }
+  ]
+}

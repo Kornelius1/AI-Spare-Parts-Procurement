@@ -1,0 +1,13 @@
+PT {supplier_name}
+
+QUOTATION
+
+Quote No: {quotation_number}
+
+Item Description: {description}
+Part No: {part_number}
+Qty: {quantity} PCS
+Unit Price: {currency} {unit_price}
+Delivery: {lead_time_days} days
+Warranty: {warranty_months} months
+Condition: {condition}

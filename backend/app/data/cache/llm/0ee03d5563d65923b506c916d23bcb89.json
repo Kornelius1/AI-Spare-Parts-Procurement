@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-RIA-2026-0028",
+  "supplier_name": "PT RIAU OIL & GAS",
+  "items": [
+    {
+      "description": "Hydraulic Vane Pump",
+      "part_number": "SUL-600-001",
+      "quantity": 2,
+      "unit_price": 190000000.0,
+      "currency": "IDR",
+      "lead_time_days": 21,
+      "warranty_months": 6,
+      "condition": "Aftermarket"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-NUS-2026-0010",
+  "supplier_name": "PT NUSANTARA HEAVY PARTS",
+  "items": [
+    {
+      "description": "Hydraulic Gear Pump",
+      "part_number": "NHP-400-002",
+      "quantity": 1,
+      "unit_price": 300000000.0,
+      "currency": "IDR",
+      "lead_time_days": 10,
+      "warranty_months": 24,
+      "condition": "OEM"
+    }
+  ]
+}

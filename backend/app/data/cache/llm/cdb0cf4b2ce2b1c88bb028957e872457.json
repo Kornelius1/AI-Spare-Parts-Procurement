@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-SUL-2026-0005",
+  "supplier_name": "PT SULAWESI EQUIPMENT",
+  "items": [
+    {
+      "description": "Hydraulic Valve",
+      "part_number": "SUL-600-001",
+      "quantity": 3,
+      "unit_price": 179000000.0,
+      "currency": "USD",
+      "lead_time_days": 21,
+      "warranty_months": 18,
+      "condition": "Reman"
+    }
+  ]
+}

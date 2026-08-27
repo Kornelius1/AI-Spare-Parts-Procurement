@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-JAV-2026-0015",
+  "supplier_name": "Unknown",
+  "items": [
+    {
+      "description": "Main Hydraulic Pump",
+      "part_number": "JAV-500-002",
+      "quantity": 3,
+      "unit_price": 300000000.0,
+      "currency": "IDR",
+      "lead_time_days": 5,
+      "warranty_months": 24,
+      "condition": "Reman"
+    }
+  ]
+}

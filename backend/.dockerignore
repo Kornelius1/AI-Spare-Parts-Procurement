@@ -1,0 +1,17 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+.env
+.git
+.gitignore
+README.md
+data/cache/llm/*
+data/evaluation/*
+data/quotations/raw/*
+data/quotations/ground_truth/*
+*.log
+alembic/versions/*
+!.gitkeep

@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-SUM-2026-0009",
+  "supplier_name": "PT SUMATERA POWER SYSTEM",
+  "items": [
+    {
+      "description": "Hydraulic Filter",
+      "part_number": "CAT-HP-390-002",
+      "quantity": 1,
+      "unit_price": 172000000.0,
+      "currency": "USD",
+      "lead_time_days": 21,
+      "warranty_months": 24,
+      "condition": "Reman"
+    }
+  ]
+}

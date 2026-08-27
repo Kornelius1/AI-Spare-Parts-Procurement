@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-NUS-2026-0035",
+  "supplier_name": "PT NUSANTARA HEAVY PARTS",
+  "items": [
+    {
+      "description": "Hydraulic Vane Pump",
+      "part_number": "NHP-400-001",
+      "quantity": 5,
+      "unit_price": 500000000.0,
+      "currency": "IDR",
+      "lead_time_days": 21,
+      "warranty_months": 6,
+      "condition": "N/A"
+    }
+  ]
+}

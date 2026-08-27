@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-RIA-2026-0022",
+  "supplier_name": "PT RIAU OIL & GAS",
+  "items": [
+    {
+      "description": null,
+      "part_number": "NHP-400-001",
+      "quantity": 5,
+      "unit_price": 250000000.0,
+      "currency": null,
+      "lead_time_days": 3,
+      "warranty_months": 12,
+      "condition": "Reman"
+    }
+  ]
+}

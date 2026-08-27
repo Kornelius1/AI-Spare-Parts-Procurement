@@ -1,0 +1,4483 @@
+{
+  "summary": {
+    "documents_evaluated": 63,
+    "fields_evaluated": 630,
+    "fields_correct": 617,
+    "field_accuracy": 97.94
+  },
+  "details": [
+    {
+      "file_name": "QT-ACE-2026-0020.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-ACE-2026-0020",
+          "actual": "QT-ACE-2026-0020",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT ACEH HEAVY INDUSTRIES",
+          "actual": "PT ACEH HEAVY INDUSTRIES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Cylinder",
+          "actual": "Hydraulic Cylinder",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 500000000,
+          "actual": 500000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-ACE-2026-0038.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-ACE-2026-0038",
+          "actual": "QT-ACE-2026-0038",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT ACEH HEAVY INDUSTRIES",
+          "actual": "PT ACEH HEAVY INDUSTRIES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-ACE-2026-0041.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-ACE-2026-0041",
+          "actual": "QT-ACE-2026-0041",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT ACEH HEAVY INDUSTRIES",
+          "actual": "PT ACEH HEAVY INDUSTRIES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BAL-2026-0003.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BAL-2026-0003",
+          "actual": "QT-BAL-2026-0003",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BALI ENGINEERING",
+          "actual": "PT BALI ENGINEERING",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Gear Pump",
+          "actual": "Hydraulic Gear Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 500000000,
+          "actual": 500000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BAL-2026-0013.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BAL-2026-0013",
+          "actual": "QT-BAL-2026-0013",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BALI ENGINEERING",
+          "actual": "PT BALI ENGINEERING",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BAL-2026-0016.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BAL-2026-0016",
+          "actual": "QT-BAL-2026-0016",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BALI ENGINEERING",
+          "actual": "PT BALI ENGINEERING",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 500000000,
+          "actual": 500000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BAL-2026-0034.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BAL-2026-0034",
+          "actual": "QT-BAL-2026-0034",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BALI ENGINEERING",
+          "actual": "PT BALI ENGINEERING",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 190000000,
+          "actual": 190000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BAL-2026-0040.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BAL-2026-0040",
+          "actual": "QT-BAL-2026-0040",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BALI ENGINEERING",
+          "actual": "PT BALI ENGINEERING",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BHE-2026-0812.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BHE-2026-0812",
+          "actual": "QT-BHE-2026-0812",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Pump",
+          "actual": "Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BOR-2026-0014.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BOR-2026-0014",
+          "actual": "QT-BOR-2026-0014",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BOR-2026-0033.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BOR-2026-0033",
+          "actual": "QT-BOR-2026-0033",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BOR-2026-0039.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BOR-2026-0039",
+          "actual": "QT-BOR-2026-0039",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BOR-2026-0042.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BOR-2026-0042",
+          "actual": "QT-BOR-2026-0042",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-BOR-2026-0048.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-BOR-2026-0048",
+          "actual": "QT-BOR-2026-0048",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-EQU-2026-0006.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-EQU-2026-0006",
+          "actual": "QT-EQU-2026-0006",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-EQU-2026-0009.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-EQU-2026-0009",
+          "actual": "QT-EQU-2026-0009",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Gear Pump",
+          "actual": "Hydraulic Gear Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-EQU-2026-0010.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-EQU-2026-0010",
+          "actual": "QT-EQU-2026-0010",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-HEA-2026-0005.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-HEA-2026-0005",
+          "actual": "QT-HEA-2026-0005",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 190000000,
+          "actual": 190000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-HEA-2026-0008.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-HEA-2026-0008",
+          "actual": "QT-HEA-2026-0008",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT BORNEO HEAVY EQUIPMENT",
+          "actual": "PT BORNEO HEAVY EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 30,
+          "actual": 30,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-HYD-2026-0002.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-HYD-2026-0002",
+          "actual": "QT-HYD-2026-0002",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0015.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0015",
+          "actual": "QT-JAV-2026-0015",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "Unknown",
+          "correct": false
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0025.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0025",
+          "actual": "QT-JAV-2026-0025",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 30,
+          "actual": 30,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0027.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0027",
+          "actual": "QT-JAV-2026-0027",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Cylinder",
+          "actual": "Hydraulic Cylinder",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0037.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0037",
+          "actual": "QT-JAV-2026-0037",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0045.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0045",
+          "actual": "QT-JAV-2026-0045",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-JAV-2026-0050.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-JAV-2026-0050",
+          "actual": "QT-JAV-2026-0050",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT JAVA HYDRAULIC",
+          "actual": "PT JAVA HYDRAULIC",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0002.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0002",
+          "actual": "QT-KAL-2026-0002",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0006.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0006",
+          "actual": "QT-KAL-2026-0006",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Cylinder",
+          "actual": "Hydraulic Cylinder",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0017.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0017",
+          "actual": "QT-KAL-2026-0017",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "PAP-700-001",
+          "actual": "PAP-700-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 30,
+          "actual": 30,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0018.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0018",
+          "actual": "QT-KAL-2026-0018",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0024.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0024",
+          "actual": "QT-KAL-2026-0024",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 190000000,
+          "actual": 190000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0030.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0030",
+          "actual": "QT-KAL-2026-0030",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KAL-2026-0036.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KAL-2026-0036",
+          "actual": "QT-KAL-2026-0036",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-KMS-2026-1198.xlsx",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-KMS-2026-1198",
+          "actual": "QT-KMS-2026-1198",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Main Pump",
+          "actual": "Hydraulic Main Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-MAC-2026-0004.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-MAC-2026-0004",
+          "actual": "QT-MAC-2026-0004",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-MAC-2026-0007.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-MAC-2026-0007",
+          "actual": "QT-MAC-2026-0007",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT KALIMANTAN MACHINERY SUPPLY",
+          "actual": "PT KALIMANTAN MACHINERY SUPPLY",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NHP-2026-0341.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NHP-2026-0341",
+          "actual": "QT-NHP-2026-0341",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0001.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 8,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0001",
+          "actual": "QT-NUS-2026-0001",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0010.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0010",
+          "actual": "QT-NUS-2026-0010",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Gear Pump",
+          "actual": "Hydraulic Gear Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0011.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0011",
+          "actual": "QT-NUS-2026-0011",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": "N/A",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0019.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0019",
+          "actual": "QT-NUS-2026-0019",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0026.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0026",
+          "actual": "QT-NUS-2026-0026",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "PAP-700-001",
+          "actual": "PAP-700-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0032.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0032",
+          "actual": "QT-NUS-2026-0032",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-002",
+          "actual": "JAV-500-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": "N/A",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0035.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0035",
+          "actual": "QT-NUS-2026-0035",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 500000000,
+          "actual": 500000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": "N/A",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "file_name": "QT-NUS-2026-0044.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-NUS-2026-0044",
+          "actual": "QT-NUS-2026-0044",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT NUSANTARA HEAVY PARTS",
+          "actual": "PT NUSANTARA HEAVY PARTS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "PAP-700-001",
+          "actual": "PAP-700-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-PAP-2026-0008.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-PAP-2026-0008",
+          "actual": "QT-PAP-2026-0008",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT PAPUA MINING SERVICES",
+          "actual": "PT PAPUA MINING SERVICES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-PAP-2026-0023.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-PAP-2026-0023",
+          "actual": "QT-PAP-2026-0023",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT PAPUA MINING SERVICES",
+          "actual": "PT PAPUA MINING SERVICES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-PAP-2026-0043.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-PAP-2026-0043",
+          "actual": "QT-PAP-2026-0043",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT PAPUA MINING SERVICES",
+          "actual": "PT PAPUA MINING SERVICES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 190000000,
+          "actual": 190000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-PAP-2026-0046.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-PAP-2026-0046",
+          "actual": "QT-PAP-2026-0046",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT PAPUA MINING SERVICES",
+          "actual": "PT PAPUA MINING SERVICES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Gear Pump",
+          "actual": "Hydraulic Gear Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 185000000,
+          "actual": 185000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-PAP-2026-0049.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-PAP-2026-0049",
+          "actual": "QT-PAP-2026-0049",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT PAPUA MINING SERVICES",
+          "actual": "PT PAPUA MINING SERVICES",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-POW-2026-0001.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-POW-2026-0001",
+          "actual": "QT-POW-2026-0001",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SUMATERA POWER SYSTEM",
+          "actual": "PT SUMATERA POWER SYSTEM",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-POW-2026-0003.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-POW-2026-0003",
+          "actual": "QT-POW-2026-0003",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SUMATERA POWER SYSTEM",
+          "actual": "PT SUMATERA POWER SYSTEM",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Main Hydraulic Pump",
+          "actual": "Main Hydraulic Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 300000000,
+          "actual": 300000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Original",
+          "actual": "Original",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-RIA-2026-0004.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 8,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-RIA-2026-0004",
+          "actual": "QT-RIA-2026-0004",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT RIAU OIL & GAS",
+          "actual": "PT RIAU OIL & GAS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Gear Pump",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": null,
+          "actual": "N/A",
+          "correct": false
+        }
+      ]
+    },
+    {
+      "file_name": "QT-RIA-2026-0022.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 8,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-RIA-2026-0022",
+          "actual": "QT-RIA-2026-0022",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT RIAU OIL & GAS",
+          "actual": "PT RIAU OIL & GAS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 250000000,
+          "actual": 250000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-RIA-2026-0028.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-RIA-2026-0028",
+          "actual": "QT-RIA-2026-0028",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT RIAU OIL & GAS",
+          "actual": "PT RIAU OIL & GAS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 2,
+          "actual": 2,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 190000000,
+          "actual": 190000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 6,
+          "actual": 6,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-RIA-2026-0031.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 9,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-RIA-2026-0031",
+          "actual": "QT-RIA-2026-0031",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT RIAU OIL & GAS",
+          "actual": "PT RIAU OIL & GAS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-001",
+          "actual": "NHP-400-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": null,
+          "correct": false
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 7,
+          "actual": 7,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Aftermarket",
+          "actual": "Aftermarket",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-RIA-2026-0047.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-RIA-2026-0047",
+          "actual": "QT-RIA-2026-0047",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT RIAU OIL & GAS",
+          "actual": "PT RIAU OIL & GAS",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "JAV-500-001",
+          "actual": "JAV-500-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Cylinder",
+          "actual": "Hydraulic Cylinder",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 30,
+          "actual": 30,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUL-2026-0005.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUL-2026-0005",
+          "actual": "QT-SUL-2026-0005",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "SUL-600-001",
+          "actual": "SUL-600-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Valve",
+          "actual": "Hydraulic Valve",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 18,
+          "actual": 18,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUL-2026-0007.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUL-2026-0007",
+          "actual": "QT-SUL-2026-0007",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "NHP-400-002",
+          "actual": "NHP-400-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Piston Pump",
+          "actual": "Hydraulic Piston Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 5,
+          "actual": 5,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUL-2026-0021.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUL-2026-0021",
+          "actual": "QT-SUL-2026-0021",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SULAWESI EQUIPMENT",
+          "actual": "PT SULAWESI EQUIPMENT",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 3,
+          "actual": 3,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 179000000,
+          "actual": 179000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "IDR",
+          "actual": "IDR",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 14,
+          "actual": 14,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUM-2026-0009.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUM-2026-0009",
+          "actual": "QT-SUM-2026-0009",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SUMATERA POWER SYSTEM",
+          "actual": "PT SUMATERA POWER SYSTEM",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-002",
+          "actual": "CAT-HP-390-002",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Filter",
+          "actual": "Hydraulic Filter",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 21,
+          "actual": 21,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 24,
+          "actual": 24,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUM-2026-0012.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUM-2026-0012",
+          "actual": "QT-SUM-2026-0012",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SUMATERA POWER SYSTEM",
+          "actual": "PT SUMATERA POWER SYSTEM",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-001",
+          "actual": "CAT-HP-390-001",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Motor",
+          "actual": "Hydraulic Motor",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 1,
+          "actual": 1,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 172000000,
+          "actual": 172000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 10,
+          "actual": 10,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": null,
+          "actual": null,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "OEM",
+          "actual": "OEM",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "file_name": "QT-SUM-2026-0029.pdf",
+      "error": null,
+      "item_count_match": true,
+      "expected_item_count": 1,
+      "actual_item_count": 1,
+      "correct": 10,
+      "total": 10,
+      "fields": [
+        {
+          "field": "quotation_number",
+          "expected": "QT-SUM-2026-0029",
+          "actual": "QT-SUM-2026-0029",
+          "correct": true
+        },
+        {
+          "field": "supplier_name",
+          "expected": "PT SUMATERA POWER SYSTEM",
+          "actual": "PT SUMATERA POWER SYSTEM",
+          "correct": true
+        },
+        {
+          "field": "items[0].part_number",
+          "expected": "CAT-HP-390-003",
+          "actual": "CAT-HP-390-003",
+          "correct": true
+        },
+        {
+          "field": "items[0].description",
+          "expected": "Hydraulic Vane Pump",
+          "actual": "Hydraulic Vane Pump",
+          "correct": true
+        },
+        {
+          "field": "items[0].quantity",
+          "expected": 4,
+          "actual": 4,
+          "correct": true
+        },
+        {
+          "field": "items[0].unit_price",
+          "expected": 210000000,
+          "actual": 210000000.0,
+          "correct": true
+        },
+        {
+          "field": "items[0].currency",
+          "expected": "USD",
+          "actual": "USD",
+          "correct": true
+        },
+        {
+          "field": "items[0].lead_time_days",
+          "expected": 30,
+          "actual": 30,
+          "correct": true
+        },
+        {
+          "field": "items[0].warranty_months",
+          "expected": 12,
+          "actual": 12,
+          "correct": true
+        },
+        {
+          "field": "items[0].condition",
+          "expected": "Reman",
+          "actual": "Reman",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

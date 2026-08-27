@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-PAP-2026-0049",
+  "supplier_name": "PT PAPUA MINING SERVICES",
+  "items": [
+    {
+      "description": null,
+      "part_number": "CAT-HP-390-002",
+      "quantity": 4,
+      "unit_price": 210000000.0,
+      "currency": "USD",
+      "lead_time_days": 5,
+      "warranty_months": 18,
+      "condition": "Reman"
+    }
+  ]
+}

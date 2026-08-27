@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+ENV/
+
+# Environment
+.env
+
+# Data lokal (raw, cache, ground truth) — sesuaikan
+data/cache/
+data/quotations/raw/*
+data/quotations/ground_truth/*
+!data/quotations/ground_truth/.gitkeep
+
+# Docker
+*.log
+
+# Alembic (kecuali yang penting)
+alembic/versions/*.py
+!alembic/versions/.gitkeep

@@ -1,0 +1,46 @@
+version: '3.9'
+
+services:
+  postgres:
+    image: postgres:17
+    container_name: aspp-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: procurement_db
+      POSTGRES_USER: procurement
+      POSTGRES_PASSWORD: procurement
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U procurement"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: aspp-app
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://procurement:procurement@postgres:5432/procurement_db
+      OLLAMA_URL: http://host.docker.internal:11434/api/generate
+      OLLAMA_MODEL: llama3.2:3b
+      APP_ENV: production
+      DEBUG: "false"
+    volumes:
+      - ./backend/data:/app/data  # mount data folder
+      - ./backend/alembic:/app/alembic  # opsional untuk migration
+    # command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    # entrypoint sudah di Dockerfile
+
+volumes:
+  postgres_data:

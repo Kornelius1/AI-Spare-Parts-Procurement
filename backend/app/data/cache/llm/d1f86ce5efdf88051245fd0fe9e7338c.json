@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-SUL-2026-0021",
+  "supplier_name": "PT SULAWESI EQUIPMENT",
+  "items": [
+    {
+      "description": "Hydraulic Vane Pump",
+      "part_number": "CAT-HP-390-003",
+      "quantity": 3,
+      "unit_price": 179000000.0,
+      "currency": "IDR",
+      "lead_time_days": 14,
+      "warranty_months": 24,
+      "condition": "OEM"
+    }
+  ]
+}

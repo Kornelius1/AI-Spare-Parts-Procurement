@@ -1,0 +1,310 @@
+from io import BytesIO
+import re
+from typing import Optional
+
+from openpyxl import load_workbook
+from pypdf import PdfReader
+
+from app.schemas.quotation import QuotationExtraction, QuotationItem
+from app.services.quotation_normalizer import normalize_quotation  
+from app.services.validation_services import validate_quotation
+from app.services.llm_extraction import extract_with_llm
+from app.services.ocr_extraction import is_pdf_scanned, ocr_pdf
+
+
+def extract_pdf(content: bytes) -> str:
+    reader = PdfReader(BytesIO(content))
+    return "\n".join(
+        page.extract_text() or ""
+        for page in reader.pages
+    )
+
+
+def extract_xlsx(content: bytes) -> list[list[object]]:
+    workbook = load_workbook(BytesIO(content), data_only=True)
+    worksheet = workbook.active
+    return [
+        list(row)
+        for row in worksheet.iter_rows(values_only=True)
+    ]
+
+def clean_text(value: str | None) -> str | None:
+    if value is None:
+        return None
+    value = re.sub(r'[\n\r\t\x0b\x0c\x00]', ' ', value)
+    value = re.sub(r'[^\x20-\x7E]', ' ', value)
+    value = re.sub(r'[^\w\s\-&]', '', value)
+    value = ' '.join(value.split())
+    return value.strip()
+
+def extract_supplier_name(text: str) -> Optional[str]:
+    # Pola utama
+    match = re.search(r"^\s*(PT\s+[A-Za-z\s&]+?)(?=\s*(?:QUOTATION|Quote No:|Item Description:)|$)", text, re.MULTILINE | re.IGNORECASE)
+    if match:
+        raw = match.group(1)
+        cutoff = re.search(r"(?i)(?:QUOTATION|Quote No:|Item Description:)", raw)
+        if cutoff:
+            raw = raw[:cutoff.start()]
+        # Normalisasi spasi ganda
+        raw = re.sub(r'\s+', ' ', raw)
+        return clean_text(raw)
+
+    # Fallback: cari baris pertama yang mengandung "PT"
+    for line in text.splitlines():
+        if re.match(r"^\s*PT\s+[A-Za-z\s&]+", line):
+            raw = line.strip()
+            cutoff = re.search(r"(?i)(?:QUOTATION|Quote No:|Item Description:)", raw)
+            if cutoff:
+                raw = raw[:cutoff.start()]
+            raw = re.sub(r'\s+', ' ', raw)
+            return clean_text(raw)
+
+    return None
+
+def extract_quotation_from_text(text: str) -> QuotationExtraction:
+    """Ekstraksi dari teks mentah (PDF atau OCR) dengan regex."""
+    supplier_name = extract_supplier_name(text)
+
+    quotation_match = re.search(r"(?:No|Quote No):\s*([\w-]+)", text)
+    description_match = re.search(r"Item Description\s*[:.]?\s*(.+?)(?=\s*Part No:|$)", text, re.IGNORECASE)
+    if not description_match:
+        description_match = re.search(r"Description\s*[:.]?\s*(.+?)(?=\s*Part No:|$)", text, re.IGNORECASE)
+    part_match = re.search(r"Part No:\s*([\w-]+)", text)
+    quantity_match = re.search(r"Qty:\s*(\d+)", text)
+
+    # Price dengan fallback PRICE/UNIT
+    price_match = re.search(
+        r"(?:Unit Price|PRICE/UNIT)\s*[:.]?\s*(IDR|Rp|USD|\$)\s*([\d,\.]+)",
+        text,
+        re.IGNORECASE
+    )
+    if not price_match:
+        price_match = re.search(
+            r"(?:Unit Price|PRICE/UNIT)\s*[:.]?\s*(IDR|Rp|USD|\$)([\d,\.]+)",
+            text,
+            re.IGNORECASE
+        )
+    # Fallback currency: cari Rp atau USD tanpa label
+    if not price_match:
+        currency_match = re.search(r"(Rp|USD)\s*([\d,\.]+)", text, re.IGNORECASE)
+        if currency_match:
+            curr_symbol = currency_match.group(1).upper()
+            if curr_symbol in ["IDR", "RP"]:
+                currency = "IDR"
+            elif curr_symbol in ["USD", "$"]:
+                currency = "USD"
+            else:
+                currency = "IDR"
+            unit_price = float(currency_match.group(2).replace(",", "").replace(".", ""))
+        else:
+            currency = "IDR"
+            unit_price = None
+    else:
+        curr_symbol = price_match.group(1).upper()
+        if curr_symbol in ["IDR", "RP"]:
+            currency = "IDR"
+        elif curr_symbol in ["USD", "$"]:
+            currency = "USD"
+        else:
+            currency = "IDR"
+        unit_price = float(price_match.group(2).replace(",", "").replace(".", ""))
+
+    # Description fallback tabel
+    if not description_match:
+        table_patterns = [
+            r"DESCRIPTION\s+CODE\s+QTY\s*\n?\s*(.+?)\s{2,}(\S+)\s{2,}(\d+)",
+            r"DESCRIPTION\s+CODE\s+QTY\s*\n?\s*(.+?)\s+(\S+)\s+(\d+)",
+            r"DESCRIPTION\s+CODE\s+QTY\s*\n?\s*(.+?)\t+(\S+)\t+(\d+)",
+        ]
+        table_match = None
+        for pattern in table_patterns:
+            table_match = re.search(pattern, text, re.IGNORECASE | re.DOTALL)
+            if table_match:
+                break
+        if table_match:
+            description_text = table_match.group(1).strip()
+            description_match = type('', (), {'group': lambda s: description_text})()
+            if not part_match:
+                part_number_text = table_match.group(2).strip()
+                part_match = type('', (), {'group': lambda s: part_number_text})()
+            if not quantity_match:
+                quantity_text = table_match.group(3).strip()
+                quantity_match = type('', (), {'group': lambda s: quantity_text})()
+
+    # Fallback part_match jika masih None
+    if not part_match:
+        part_match = re.search(r"Part\s*No\s*[:.]?\s*([\w-]+)", text, re.IGNORECASE)
+    if not quantity_match:
+        quantity_match = re.search(r"Qty\s*[:.]?\s*(\d+)", text, re.IGNORECASE)
+
+    delivery_match = re.search(r"(?:Delivery|Estimated Delivery):\s*(\d+)", text, re.IGNORECASE)
+
+    warranty_match = re.search(r"Warranty\s*[:.]?\s*(\d+)", text, re.IGNORECASE)
+    warranty_months = int(warranty_match.group(1)) if warranty_match else None
+    if warranty_months == 0:
+        warranty_months = None
+    if warranty_months is None:
+        warranty_na = re.search(r"Warranty\s*[:.]?\s*N/A", text, re.IGNORECASE)
+        if warranty_na:
+            warranty_months = None
+
+    condition_match = re.search(r"(?:Condition|Product Type|Status|Goods Condition)\s*[:.]?\s*(\S+)", text, re.IGNORECASE)
+    if not condition_match:
+        condition_match = re.search(r"Condition\s*[:.]?\s*(\S+)", text, re.IGNORECASE)
+
+    # === FALLBACK: Format tanpa label (nilai berurutan) ===
+    if not description_match and not part_match and not quantity_match:
+        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        quote_idx = None
+        for i, line in enumerate(lines):
+            if re.search(r"Quote No:", line, re.IGNORECASE):
+                quote_idx = i
+                break
+        if quote_idx is not None and len(lines) > quote_idx + 7:
+            desc_candidate = lines[quote_idx + 1]
+            part_candidate = lines[quote_idx + 2]
+            qty_candidate = lines[quote_idx + 3]
+            price_candidate = lines[quote_idx + 4]
+            lead_candidate = lines[quote_idx + 5]
+            warranty_candidate = lines[quote_idx + 6]
+            condition_candidate = lines[quote_idx + 7] if len(lines) > quote_idx + 7 else None
+
+            description_match = type('', (), {'group': lambda s: desc_candidate})()
+            part_match = type('', (), {'group': lambda s: part_candidate})()
+            qty_match = re.search(r"(\d+)", qty_candidate)
+            if qty_match:
+                quantity_match = type('', (), {'group': lambda s: qty_match.group(1)})()
+
+            # Price sudah di-handle di atas, tapi kita override jika price_match None
+            if not price_match:
+                price_match = re.search(r"(IDR|USD|Rp|\$)\s*([\d,\.]+)", price_candidate, re.IGNORECASE)
+                if not price_match:
+                    price_match = re.search(r"([\d,\.]+)", price_candidate)
+                    if price_match:
+                        currency = "IDR"
+                        unit_price = float(price_match.group(1).replace(",", "").replace(".", ""))
+
+            delivery_match = re.search(r"(\d+)\s*days?", lead_candidate, re.IGNORECASE)
+            warranty_match = re.search(r"(\d+)\s*months?", warranty_candidate, re.IGNORECASE)
+            if warranty_match:
+                warranty_months = int(warranty_match.group(1))
+                if warranty_months == 0:
+                    warranty_months = None
+
+            if condition_candidate:
+                condition_match = type('', (), {'group': lambda s: condition_candidate})()
+
+    condition = clean_text(condition_match.group(1)) if condition_match else None
+    if condition:
+        condition = re.sub(r'[^\w\s\-]', '', condition)
+        condition = condition.strip()
+        if condition.upper() in ["N/A", "NA", "NOT APPLICABLE"]:
+            condition = None
+
+    return QuotationExtraction(
+        quotation_number=clean_text(quotation_match.group(1)) if quotation_match else None,
+        supplier_name=supplier_name,
+        items=[
+            QuotationItem(
+                description=clean_text(description_match.group(1)).strip() if description_match else None,
+                part_number=clean_text(part_match.group(1)) if part_match else None,
+                quantity=int(quantity_match.group(1)) if quantity_match else None,
+                unit_price=unit_price,
+                currency=currency or "IDR",
+                lead_time_days=int(delivery_match.group(1)) if delivery_match else None,
+                warranty_months=warranty_months,
+                condition=condition,
+            )
+        ],
+    )
+
+def extract_quotation_from_pdf(content: bytes) -> QuotationExtraction:
+    text = extract_pdf(content)
+    return extract_quotation_from_text(text)
+
+def extract_quotation_from_xlsx(content: bytes) -> QuotationExtraction:
+    rows = extract_xlsx(content)
+    supplier_name = rows[0][0]
+    quotation_number = rows[2][1]
+    headers = rows[4]
+    values = rows[5]
+    data = dict(zip(headers, values))
+
+    delivery_match = re.search(r"\d+", str(data["DELIVERY"]))
+    warranty_match = re.search(r"\d+", str(data["WARRANTY"]))
+
+    return QuotationExtraction(
+        quotation_number=str(quotation_number),
+        supplier_name=str(supplier_name),
+        items=[
+            QuotationItem(
+                description=str(data["DESCRIPTION"]),
+                part_number=str(data["CODE"]),
+                quantity=int(data["QTY"]),
+                unit_price=float(data["UNIT PRICE"]),
+                currency=str(data["CURRENCY"]),
+                lead_time_days=int(delivery_match.group()) if delivery_match else None,
+                warranty_months=int(warranty_match.group()) if warranty_match else None,
+                condition=str(data["CONDITION"]),
+            )
+        ],
+    )
+
+
+
+
+def process_document(filename: str, content: bytes) -> QuotationExtraction:
+    filename_lower = filename.lower()
+    if filename_lower.endswith(".pdf"):
+        try:
+            extracted = extract_quotation_from_pdf(content)
+        except Exception as e:
+            print(f"Regex extraction error: {e}")
+            extracted = None
+
+        if not extracted or not extracted.items:
+                if is_pdf_scanned(content):
+                    print(f"Scanned PDF detected: {filename}, running OCR...")
+                    ocr_text = ocr_pdf(content)
+                    if ocr_text and len(ocr_text.strip()) > 50:
+                        print("OCR succeeded, extracting from OCR text...")
+                        extracted = extract_quotation_from_text(ocr_text)
+                        if extracted and extracted.items:
+                            print("OCR extraction succeeded")
+                            return extracted
+                        else:
+                            # fallback ke LLM pada OCR text
+                            print("OCR regex failed, trying LLM on OCR text...")
+                            llm_result = extract_with_llm(ocr_text)
+                            if llm_result and llm_result.items:
+                                return llm_result
+                    else:
+                        print("OCR failed or returned little text")
+                # Jika bukan scan, atau OCR gagal, lanjut ke LLM biasa
+                else:
+                    print(f"Regex returned no data for {filename}, trying LLM...")
+                    text = extract_pdf(content)
+                    llm_result = extract_with_llm(text)
+                    if llm_result and llm_result.items:
+                        print("LLM succeeded for", filename)
+                        return llm_result
+                    else:
+                        print("LLM also failed, returning empty extraction")
+                        return QuotationExtraction(quotation_number=None, supplier_name=None, items=[])
+
+        validation = validate_quotation(extracted)
+        if validation.confidence == "LOW":
+            print(f"Confidence LOW for {filename}, trying LLM...")
+            text = extract_pdf(content)
+            llm_result = extract_with_llm(text)
+            if llm_result and llm_result.items:
+                print("LLM extraction succeeded for:", filename)
+                return llm_result
+            else:
+                print("LLM returned empty or None, using regex result")
+        return extracted
+
+    elif filename_lower.endswith(".xlsx"):
+        return extract_quotation_from_xlsx(content)
+
+    raise ValueError(f"Unsupported document format: {filename_lower}")

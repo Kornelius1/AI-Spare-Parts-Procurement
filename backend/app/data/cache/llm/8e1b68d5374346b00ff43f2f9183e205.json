@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-RIA-2026-0031",
+  "supplier_name": "PT RIAU OIL & GAS",
+  "items": [
+    {
+      "description": "Hydraulic Piston Pump",
+      "part_number": "NHP-400-001",
+      "quantity": 3,
+      "unit_price": 179000000.0,
+      "currency": null,
+      "lead_time_days": 7,
+      "warranty_months": null,
+      "condition": "Aftermarket"
+    }
+  ]
+}

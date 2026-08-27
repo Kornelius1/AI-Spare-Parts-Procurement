@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-PAP-2026-0046",
+  "supplier_name": "PT PAPUA MINING SERVICES",
+  "items": [
+    {
+      "description": "Hydraulic Gear Pump",
+      "part_number": "CAT-HP-390-003",
+      "quantity": 3,
+      "unit_price": 185000000.0,
+      "currency": null,
+      "lead_time_days": 5,
+      "warranty_months": 18,
+      "condition": "Reman"
+    }
+  ]
+}

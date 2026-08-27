@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-NUS-2026-0032",
+  "supplier_name": "PT NUSANTARA HEAVY PARTS",
+  "items": [
+    {
+      "description": "Main Hydraulic Pump",
+      "part_number": "JAV-500-002",
+      "quantity": 1,
+      "unit_price": 250000000.0,
+      "currency": "IDR",
+      "lead_time_days": 5,
+      "warranty_months": 24,
+      "condition": "N/A"
+    }
+  ]
+}

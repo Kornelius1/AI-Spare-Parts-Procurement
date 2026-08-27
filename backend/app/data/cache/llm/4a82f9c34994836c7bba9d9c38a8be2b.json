@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-NUS-2026-0001",
+  "supplier_name": "PT NUSANTARA HEAVY PARTS",
+  "items": [
+    {
+      "description": null,
+      "part_number": "SUL-600-001",
+      "quantity": 5,
+      "unit_price": 172000000.0,
+      "currency": null,
+      "lead_time_days": 7,
+      "warranty_months": 24,
+      "condition": "Reman"
+    }
+  ]
+}

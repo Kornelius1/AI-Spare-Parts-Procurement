@@ -1,0 +1,16 @@
+{
+  "quotation_number": "QT-BAL-2026-0040",
+  "supplier_name": "PT BALI ENGINEERING",
+  "items": [
+    {
+      "description": "Hydraulic Piston Pump",
+      "part_number": "CAT-HP-390-002",
+      "quantity": 2,
+      "unit_price": 172000000.0,
+      "currency": "USD",
+      "lead_time_days": 7,
+      "warranty_months": 6,
+      "condition": "OEM"
+    }
+  ]
+}
