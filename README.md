@@ -1,7 +1,7 @@
 # AI Spare Parts Procurement – Quotation Extraction API
 
 System to extract quotation data from PDF/XLSX, normalize parts, validate data, assign confidence scores, and store results in PostgreSQL. Supports OCR and LLM fallback (Ollama).
-
+ 
 ---
 
 ## Features
